@@ -1,0 +1,155 @@
+[
+    {
+        "id": 1,
+        "name": "Ankush",
+        "email": "ankush@example.com",
+        "liked_pages": [
+            "Music",
+            "Sports"
+        ],
+        "friends": [
+            8,
+            9,
+            6,
+            7
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Rohan",
+        "email": "rohan@example.com",
+        "liked_pages": [
+            "Sports",
+            "Movies"
+        ],
+        "friends": [
+            1,
+            2,
+            11,
+            14
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Farhan",
+        "email": "rohan@example.com",
+        "liked_pages": [
+            "Discovery",
+            "Nature"
+        ],
+        "friends": [
+            11,
+            12
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Dnyaneshwari",
+        "email": "dnyanu@example.com",
+        "liked_pages": [
+            "Sports",
+            "Movies"
+        ],
+        "friends": [
+            1
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Gaurav",
+        "email": "gk@example.com",
+        "liked_pages": [
+            "Sports",
+            "Movies"
+        ],
+        "friends": [
+            1
+        ]
+    },
+    {
+        "id": 8,
+        "name": "Ram",
+        "email": "ram@example.com",
+        "liked_pages": [
+            "Music"
+        ],
+        "friends": [
+            1
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Krishna",
+        "email": "krishna@example.com",
+        "liked_pages": [
+            "Sports",
+            "Movies"
+        ],
+        "friends": [
+            8
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Radha",
+        "email": "radha@example.com",
+        "liked_pages": [
+            "Sports",
+            "Movies"
+        ],
+        "friends": [
+            9
+        ]
+    },
+    {
+        "id": 11,
+        "name": "Mohan",
+        "email": "mohan@example.com",
+        "liked_pages": [
+            "Sports",
+            "Movies"
+        ],
+        "friends": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 13,
+        "name": "Pranit",
+        "email": "pj@example.com",
+        "liked_pages": [
+            "Sports",
+            "Movies"
+        ],
+        "friends": [
+            14,
+            15
+        ]
+    },
+    {
+        "id": 14,
+        "name": "Badal",
+        "email": "badal@example.com",
+        "liked_pages": [
+            "Education"
+        ],
+        "friends": [
+            12,
+            13
+        ]
+    },
+    {
+        "id": 15,
+        "name": "Mohit",
+        "email": "rohan@example.com",
+        "liked_pages": [
+            "Sports",
+            "Movies"
+        ],
+        "friends": [
+            13,
+            14
+        ]
+    }
+]

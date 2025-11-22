@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "name": "Ankush",
+    "email": "ankush@example.com",
+    "liked_pages": [101, 102, 102],
+    "friends": [8,9,6,7]
+  },
+  {
+    "id": 2,
+    "name": "",
+    "email": "empty@example.com",
+    "liked_pages": [101],
+    "friends": [1]
+  },
+  {
+    "id": 3,
+    "name": "Rohan",
+    "email": "rohan@example.com",
+    "liked_pages": [102, 103],
+    "friends": [1, 2, 14,11]
+  },
+  {
+    "id": 4,
+    "name": "Farhan",
+    "email": "rohan@example.com",
+    "liked_pages": [105, 113],
+    "friends": [11, 12]
+  },
+  {
+    "id": 5,
+    "name": "",
+    "email": "empty@example.com",
+    "liked_pages": [111],
+    "friends": [2]
+  },
+  {
+    "id": 6,
+    "name": "Dnyaneshwari",
+    "email": "dnyanu@example.com",
+    "liked_pages": [102, 103],
+    "friends": [1]
+  },
+  {
+    "id": 7,
+    "name": "Gaurav",
+    "email": "gk@example.com",
+    "liked_pages": [102, 103],
+    "friends": [1]
+  },
+  {
+    "id": 8,
+    "name": "Ram",
+    "email": "ram@example.com",
+    "liked_pages": [101],
+    "friends": [1]
+  },
+  {
+    "id": 9,
+    "name": "Krishna",
+    "email": "krishna@example.com",
+    "liked_pages": [102, 103],
+    "friends": [8]
+  },
+  {
+    "id": 10,
+    "name": "Radha",
+    "email": "radha@example.com",
+    "liked_pages": [102, 103],
+    "friends": [9]
+  },
+  {
+    "id": 11,
+    "name": "Mohan",
+    "email": "mohan@example.com",
+    "liked_pages": [102, 103],
+    "friends": [1, 2]
+  },
+  {
+    "id": 12,
+    "name": "",
+    "email": "empty@example.com",
+    "liked_pages": [101],
+    "friends": [1]
+  },
+  {
+    "id": 13,
+    "name": "Pranit",
+    "email": "pj@example.com",
+    "liked_pages": [102, 103],
+    "friends": [14,15]
+  },
+  {
+    "id": 14,
+    "name": "Badal",
+    "email": "badal@example.com",
+    "liked_pages": [111],
+    "friends": [12,13]
+  },
+  {
+    "id": 15,
+    "name": "Mohit",
+    "email": "rohan@example.com",
+    "liked_pages": [102, 103],
+    "friends": [13,14]
+  }
+]
